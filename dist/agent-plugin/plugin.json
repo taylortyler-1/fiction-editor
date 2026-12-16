@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fiction-editor",
+  "version": "0.1.0",
+  "description": "Agent Skills for editing fiction writing",
+  "author": {
+    "name": "Taylor Tyler",
+    "email": "taylortyler-1@pm.me"
+  },
+  "license": "MIT"
+}

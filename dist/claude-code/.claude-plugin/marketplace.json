@@ -1,0 +1,16 @@
+{
+  "name": "fiction-editor",
+  "description": "Agent Skills for editing fiction writing",
+  "owner": {
+    "name": "Taylor Tyler",
+    "email": "taylortyler-1@pm.me"
+  },
+  "plugins": [
+    {
+      "name": "fiction-editor",
+      "description": "Agent Skills for editing fiction writing",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}

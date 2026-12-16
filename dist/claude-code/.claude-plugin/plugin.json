@@ -1,0 +1,10 @@
+{
+  "name": "fiction-editor",
+  "description": "Agent Skills for editing fiction writing",
+  "author": {
+    "name": "Taylor Tyler",
+    "email": "taylortyler-1@pm.me"
+  },
+  "license": "MIT",
+  "version": "0.1.0"
+}
