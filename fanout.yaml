@@ -9,4 +9,4 @@ author:
 license: MIT
 # icon: ./icon.png
 # files: [servers/my-mcp]
-platforms: [agent-plugin, antigravity, claude-code, copilot, cursor, gemini-cli, pi]
+platforms: [agent-plugin, antigravity, claude-code]
